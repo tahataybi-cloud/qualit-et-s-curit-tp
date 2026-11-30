@@ -1,5 +1,5 @@
 # Uniquement pour la comparaison pédagogique. Ne pas déployer.
-FROM node:16
+FROM node:26
 WORKDIR /app
 COPY . .
 RUN npm install
