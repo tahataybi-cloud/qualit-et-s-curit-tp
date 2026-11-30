@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+.scannerwork/
+playwright-report/
+test-results/
+.env
+*.log
+*.tar
+preuves/*
+!preuves/.gitkeep
