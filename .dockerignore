@@ -1,0 +1,15 @@
+node_modules
+.git
+coverage
+playwright-report
+test-results
+.scannerwork
+.env
+*.log
+*.tar
+preuves
+docs
+scripts
+tests
+.github
+Dockerfile.naif
